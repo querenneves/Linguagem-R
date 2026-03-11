@@ -1,0 +1,40 @@
+Vetores: qualquer objeto
+
+X <-8
+
+Vetor de uma posição
+
+----------------------------------------------------------------
+
+X <- c (1,2,3,4,5,6)
+Vetor 6 posições
+
+X 
+Le todo o vetor
+
+X[1] 
+Le a posição 1
+
+X[1] <- 10
+Altera a posição 1
+
+----------------------------------------------------------------
+Matrizes 
+
+Duas dimensões (linhas e colunas)
+Permite um único tipo de dado
+Linhas e colunas podem ter nomes
+Ler ou alterar posição:
+Volcano[linha,coluna]
+
+Data Frame é semelhante a metrizes - porem perite colunas com tipos de dados diferentes - se assemelha a uma planilha eletronica 
+Sintaze para acessar coluna 
+Dataframe$coluna
+----------------------------------------------------------------
+Listas 
+
+N objetos, em sequências, de classes diferentes
+----------------------------------------------------------------
+Fatores
+
+Variaveis Categóricas - tipo de dado R

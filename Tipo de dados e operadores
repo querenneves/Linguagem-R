@@ -1,0 +1,21 @@
+Caractere; Numerico; inteiro e fator
+----------------------------------------------------------------
+atribuição de valor = <-
+----------------------------------------------------------------
+Declaração de variável é implícita
+delta <- 8 (real)
+delta <- 8L (inteiro)
+logico <-F
+caractere <_ "Texto"
+----------------------------------------------------------------
+Operadores & Lógicos - Principais que encontro em outras linguagens de programação 
+----------------------------------------------------------------
+Funções matematicas nativas 
+abs - Valor absoluto
+sqrt - Raiz quadrada
+sum - Soma
+log - Logaritmo base 10
+cos - Cosseno
+sin - Seno
+tan - Tangente
+exp - Exponencial

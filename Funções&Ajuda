@@ -1,0 +1,48 @@
+Funções: Semelhante a outras linagugens de programação 
+Pode ou não requerer argumentos
+
+Exemplo:
+
+getwd()
+
+Retorna o diretório padrão 
+
+É flexível com argumentos:
+Pode nomear argumentos
+Pode separar argumento pela ordem esperada, sem nomear
+Pode omitir intermediários
+Precisa passar com argumento padrão
+
+Funções complexas é recomendado nomear
+
+----------------------------------------------------------------
+
+Ajuda
+
+help(sd)
+
+As vezes precisa instalar e carregar o pacote
+
+----------------------------------------------------------------
+
+Principais 
+
+head() - Visualizar primeiras linhas 
+
+tail() - Visualizar últimas linhas
+
+summary() - Resumo estatíco de um conjunto de dados
+
+file.choose() - Caminho de arquivos
+
+dim() - Dimensões de um conjunto de dados
+
+length() - Comprimento do vetor 
+
+colnames() - Nomes das colunas de um conjunto de dados
+
+rownames() - Nomes das linhas de um conjunto de dados
+
+colbind() - Add coluna
+
+predict() - função genérica de MN
